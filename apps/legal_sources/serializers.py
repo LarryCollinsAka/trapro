@@ -1,13 +1,9 @@
-
-"""
+﻿"""
 TRAPRO Legal Source API Serializers
 ===================================
 
-This module validates incoming API data for legal source documents.
-
-The serializer handles API-level validation. Actual file integrity,
-duplicate detection, and storage remain the responsibility of the
-legal source ingestion service.
+This module validates source uploads and serializes stored source
+documents for the Legal Sources API.
 """
 
 from rest_framework import serializers
@@ -16,32 +12,27 @@ from apps.legal_sources.models import SourceDocument
 
 
 class SourceDocumentUploadSerializer(serializers.Serializer):
-    """
-    Validate metadata and file data submitted when uploading a source.
+    """Validate metadata and file data submitted during source upload."""
 
-    The serializer deliberately does not save the document itself.
-    The ingestion service handles document creation and file storage.
-    """
-
-    # Human-readable title of the legal or academic document.
+    # Human-readable source title.
     title = serializers.CharField(max_length=500)
 
-    # Original file supplied by the user.
+    # Original document supplied by the uploader.
     original_file = serializers.FileField()
 
-    # Classification of the legal or academic source.
+    # Legal or academic source classification.
     source_type = serializers.ChoiceField(
         choices=SourceDocument.SourceType.choices,
         default=SourceDocument.SourceType.OTHER,
     )
 
-    # Language classification of the source document.
+    # Primary language of the source document.
     language = serializers.ChoiceField(
         choices=SourceDocument.Language.choices,
         default=SourceDocument.Language.OTHER,
     )
 
-    # Legal jurisdiction associated with the document.
+    # Jurisdiction or legal system associated with the document.
     jurisdiction = serializers.CharField(
         max_length=150,
         required=False,
@@ -49,7 +40,7 @@ class SourceDocumentUploadSerializer(serializers.Serializer):
         default="",
     )
 
-    # Official legal citation or reference, when available.
+    # Official citation or legal reference.
     citation = serializers.CharField(
         max_length=500,
         required=False,
@@ -57,12 +48,73 @@ class SourceDocumentUploadSerializer(serializers.Serializer):
         default="",
     )
 
-    # Additional information about the source.
+    # Additional source information.
     description = serializers.CharField(
         required=False,
         allow_blank=True,
         default="",
     )
 
-    # Explicitly allow a duplicate only when requested.
+    # Explicitly permit duplicate file contents when requested.
     allow_duplicate = serializers.BooleanField(default=False)
+
+
+class SourceDocumentSerializer(serializers.ModelSerializer):
+    """
+    Serialize source metadata for library and detail API responses.
+
+    The physical storage path is never exposed. The file URL is returned
+    only when the configured storage backend provides an accessible URL.
+    """
+
+    # Display the uploader's username without exposing user credentials.
+    uploaded_by_display = serializers.SerializerMethodField()
+
+    # Build an absolute file URL when the storage backend supports it.
+    file_url = serializers.SerializerMethodField()
+
+    class Meta:
+        model = SourceDocument
+        fields = [
+            "id",
+            "title",
+            "original_filename",
+            "file_extension",
+            "mime_type",
+            "file_size",
+            "sha256_checksum",
+            "source_type",
+            "language",
+            "jurisdiction",
+            "citation",
+            "description",
+            "uploaded_by_display",
+            "uploaded_at",
+            "updated_at",
+            "file_url",
+        ]
+        read_only_fields = fields
+
+    def get_uploaded_by_display(self, obj):
+        """Return a safe human-readable uploader identifier."""
+        if not obj.uploaded_by:
+            return "Unknown"
+
+        return (
+            getattr(obj.uploaded_by, "get_full_name", lambda: "")()
+            or getattr(obj.uploaded_by, "username", "")
+            or "Unknown"
+        )
+
+    def get_file_url(self, obj):
+        """Return an absolute URL when the original file is available."""
+        if not obj.original_file:
+            return None
+
+        try:
+            request = self.context.get("request")
+            file_url = obj.original_file.url
+
+            return request.build_absolute_uri(file_url) if request else file_url
+        except (ValueError, AttributeError):
+            return None

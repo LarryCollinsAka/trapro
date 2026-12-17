@@ -1,0 +1,484 @@
+CHAPTER FOUR
+ANALYSIS OF TERMINOLOGICAL ENTRIES IN CONTRACTS AND CIVIL LIABILITY
+4.0 Introduction
+This chapter is the practical work of the present study. Chapter Three found a list of legal words worth studying, taken from Book III of the Cameroonian Civil Code and from Cameroonian court cases. By the end of this chapter, one would be able to see, term by term, how a French legal word became a reliable English word, and why that word was chosen. 
+4.1 Terminological Records
+4.1.1. Terminological Records For Contracts
+Terminological Record 1: Cause
+1. Term	Cause
+2. Grammatical Category	Noun, feminine (n.f.)
+3. Source of the Term (Civil Code)	Book III, Title III, Article 1108.
+4. Definition	A legally acceptable reason why each side is agreeing to be bound. 
+5. Context of Use-French	Civil Code (Article 1108): Quatre conditions sont essentielles pour la validité d'une convention: Le consentement de la partie qui s'oblige; Sa capacité de contracter; Un objet certain qui forme la matière de l'engagement; Une cause licite dans l'obligation.
+6. Translation of Context of Use-English	Civil Code: Four things are needed for an agreement to be valid: the consent of the party who binds itself; the latter’s ability to make contracts; a clear object forming the subject of the promise; a lawful cause for the contract.
+7. English Equivalent 	Cause 
+8. Alternative Terms	Lawful basis
+9. Domain	Private Law - Contract
+
+Terminological record 2: Objet (du contrat)
+1. Term	Objet (du contrat)
+2. Grammatical Category	Noun, masculine (n.m.)
+3. Source of the Term (Civil Code)	Book III, Title III, Article 1108.
+4. Definition	What the contract is actually about, the thing being sold, the service being performed, the property being leased. Article 1108 lists this as one of the things a contract needs to be valid.
+5. Context of Use-French	Civil Code (Article 1108): Un objet certain qui forme la matière de l'engagement.
+Court judgment: Le bailleur qui modifie unilatéralement l'objet du contrat de bail commercial et offre de conclure un nouveau contrat avec le preneur ne saurait, sans l'avoir fait, saisir la juridiction compétente aux fins de [résiliation].
+6. Translation of Context of Use-English	Civil Code: A clear object forming the subject matter of the promise.
+Court judgment: A landlord who, on his own, changes the subject-matter of a commercial lease agreement and offers to sign a new contract with the tenant cannot then, without having done so, ask the court to [end the lease].
+7. English Equivalent 	Object / Subject matter
+8. Alternative Terms	Matière de l'engagement - Subject of the promise or agreement
+9. Domain	Private Law - Contract
+
+ 
+Terminological Record 3: Clause Pénale
+1. Term	Clause Pénale
+2. Grammatical Category	Noun phrase, feminine (n.f.)
+3. Source of the Term (Civil Code)	Book III, Title III, Article 1226.
+4. Definition	A term the parties put in their own contract, in advance, saying what will happen, usually, what will be paid if one side does not perform its contract. 
+5. Context of Use-French	Civil Code (Article 1226): La clause pénale est celle par laquelle une personne, pour assurer l'exécution d'une convention, s'engage à quelque chose en cas d'inexécution.
+6. Translation of Context of Use-English	Civil Code: A penal clause is one by which a person, to make sure an agreement is carried out, promises to do something if it is not respected.
+7. English Equivalent 	Penal clause, a liquidated-damages clause
+8. Alternative Terms	Clause de dommages-intérêts forfaitaires - A pre-agreed damages clause
+9. Domain	Private Law - Contract
+
+Terminological record 4: Résolution (du contrat)
+1. Term	Résolution (du contrat)
+2. Grammatical Category	Noun, feminine (n.f.)
+3. Source of the Term (Civil Code)	Book III, Title III, Article 1184.
+4. Definition	Cancelling a contract because one side did not perform it, and treating the contract as if it had never existed.
+5. Context of Use-French	Civil Code (Article 1184), quoted by a Cameroonian court in a real lease case: la partie envers laquelle l'engagement n'a point été exécuté a le choix, ou de forcer l'autre à l'exécution de la convention lorsqu'elle est encore possible, ou d'en demander la résolution avec dommages intérêts.
+6. Translation of Context of Use-English	The party to whom the promise was not carried out may choose either to force the other party to comply with the agreement, where this is still possible, or to ask for it to be cancelled, together with damages.
+7. English Equivalent 	Termination for non-performance.
+8. Alternative Terms	Judicial rescission of the contract /Annulment /Cancelling
+9. Domain	Private Law - Contract
+
+Terminological record 5: Résiliation
+1. Term	Résiliation
+2. Grammatical Category	Noun, feminine (n.f.)
+3. Source of the Term (Court Ruling)	High Court of Wouri
+4. Definition	Ending a contract only for the future, without cancelling what already happened in the past unlike résolution (above), which renders the contract null and void.
+5. Context of Use-French	Court judgment (Tribunal de Grande Instance du Wouri, civil judgment No. 0002/CIV of 15 January 2013, Société Toy's Center SARL v A Ernest): cette détermination du défendeur à rompre les relations contractuelles avant l'échéance convenue constitue, en droit civil des obligations, une résiliation abusive ... cette créance trouvant ses racines dans un bail écrit assorti d'une clause résolutoire.
+6. Translation of Context of Use-English	The defendant's decision to terminate the contract before the agreed date amounts, in the civil law of contracts, to a wrongful termination ... such a claim being rooted in a written lease containing a termination clause.
+7. English Equivalent	Termination.
+8. Alternative Terms	Résiliation abusive - Wrongful termination
+9. Domain	Private Law - Contract
+
+
+Terminological record 6: Inexécution (du contrat)
+1. Term	Inexécution (du contrat)
+2. Grammatical Category	Noun, feminine (n.f.)
+3. Source of the Term (Civil Code)	Book III, Title III, Article 1147.
+4. Definition	Not carrying out what the contract promised. Article 1147 says a debtor who does not perform a contract, or performs it late, must pay damages, unless he can show the failure came from a cause outside his control.
+5. Context of Use - French	Civil Code (Art. 1147): Le débiteur est condamné, s'il y a lieu, au payement de dommages et intérêts, soit à raison de l'inexécution de l'obligation, soit à raison du retard dans l'exécution, toutes les fois qu'il ne justifie pas que l'inexécution provient d'une cause étrangère qui ne peut lui être imputée.
+Court judgment: Cette détermination du défendeur à rompre les relations contractuelles avant l'échéance convenue constitue, en droit civil des obligations, une résiliation abusive ou mieux l'inexécution de l'obligation.
+6. Translation of Context of Use-English	Civil Code: A debtor must, where this applies, pay damages, either because the contractual obligation was not carried out, or because it was carried out late, whenever the party cannot show that the failure came from an external cause, not its fault.
+Court judgment: The defendant's decision to breach the contract before the agreed date amounts, in the civil law of contracts, to a wrongful termination or, put more accurately, a breach of contract.
+7. English Equivalent 	Breach of contract
+8. Alternative Terms	Rupture (du contrat) – breach of contract
+9. Domain	Private Law - Contract
+
+Terminological record 7: Mise en demeure
+1. Term	Mise en demeure
+2. Grammatical Category	Noun phrase, feminine (n.f.)
+3. Source of the Term (Civil Code)	Book III, Title III, Article 1139.
+4. Definition	A formal, written warning a creditor sends to a debtor who has not yet performed or respected an agreement, officially telling the debtor that performance is now required.
+5. Context of Use-French	Civil Code (Article 1139): Le débiteur est constitué en demeure, soit par une sommation ou par autre acte équivalent, soit par l'effet de la convention.
+Court judgment (lease dispute): renouvelés plus de deux mois après une mise en demeure du bailleur.
+Court judgment (service-contract dispute): Me TCHAMBOU KEOU Jean Bernard, Avocat à Yaoundé, a reçu la mise en demeure le 31 octobre 2008.
+6. Translation of Context of Use-English	Civil Code: A debtor is given a notice either through a formal demand or another alternative act, or by the effect of the agreement itself.
+Judgment 1: renewed more than two months after a formal notice from the lessor.
+Judgment 2: Me TCHAMBOU KEOU Jean Bernard, a lawyer in Yaounde, received the formal notice on 31 October 2008.
+7. English Equivalent	Formal notice 
+8. Alternative Terms	
+9. Domain	Private Law - Contract
+
+Terminological record 8: Obligation de moyens / Obligation de résultat
+1. Term	Obligation de moyens / Obligation de résultat
+2. Grammatical Category	Noun phrase, feminine (n.f.)
+3. Source of the Term (Court Ruling)	Applied by Cameroonian courts, shown under Article 453 of the OHADA Uniform Act on General Commercial Law.
+4. Definition	Obligation de moyens (obligation to exaercise skill and care) only promises that someone will try their reasonable best, a doctor promising treatment is a classic example, since a doctor cannot promise a cure. Obligation de résultat (obligation to achieve a specific result) promises an actual outcome, so trying hard is not enough if the outcome does not happen.
+5. Context of Use - French	Court judgment (transport dispute): le commissionnaire de transport est investi d'une mission relative à l'organisation du transport dans son ensemble. Il s'engage à faire exécuter le transport d'une marchandise d'un lieu à l'autre. Il a une obligation de résultat.
+6. Translation of Context of Use - English	The carrier is given the task of organising transportation as a whole. It promises to have the goods carried from one place to another. It has the contractual obligation to achieve a specific result.
+7. English Equivalent	The contractual obligation to achieve reasonable skill and care / The contractual obligation to achieve a specific result. 
+8. Alternative Terms	
+9. Domain	Private Law - Contract
+
+
+Terminological record 9: Cession de créance
+1. Term	Cession de créance
+2. Grammatical Category	Noun phrase, feminine (n.f.)
+3. Source of the Term (Civil Code)	Book III, Title III, Chapter VIII, Du transport des créances et autres droits incorporels, Articles 1689–1691.
+4. Definition	A creditor (the assignor / cédant) transfers their legal right to claim a debt or payment from a third party (the assignee / cessionnaire), who then becomes the new creditor entitled to collect payment from the debtor.
+5. Context of Use - French	Civil Code (Article 1689): Dans le transport d'une créance, d'un droit ou d'une action sur un tiers, la délivrance s'opère entre le cédant et le cessionnaire.
+6. Translation of Context of Use-English	Civil Code: In the transfer of a claim, a right, or an action against a third party, the transaction happens between the assignor and the assignee.
+7. English Equivalent 	Assignment of a receivable / Assignment of a debt
+8. Alternative Terms	
+9. Domain	Private Law - Contract
+
+
+Terminological record 10: Exécution forcée
+1. Term	Exécution forcée
+2. Grammatical Category	Noun phrase, feminine (n.f.)
+3. Source of the Term (Civil Code)	Book III (Articles 1184, 1142–1144).
+4. Definition	Making someone carry out their promise, or pay what they owe, or respect their undertaking using the power of the courts and bailiffs because they did not do it on their own.
+5. Context of Use-French	Court judgment: la saisie-attribution de créances qui est une mesure d'exécution forcée.
+Court judgment: avant de passer à l'exécution forcée, ils ont pris la peine de lui faire une seconde signification.
+6. Translation of Context of Use-English	Judgment 1: attachment of debts which is a proceedings enforcement measure.
+Judgment 2: before moving to forced contract performance, they took care to give a second formal notice.
+7. English Equivalent	Forced/Compulsory contract performance 
+8. Alternative Terms	Saisie-attribution - Attachment of a debt, a contract enforcement measure mentioned in the judgment above.
+9. Domain	Private Law - Contract
+
+
+Terminological record 11: Vices cachés / Garantie des vices cachés
+1. Term	Vices cachés / Garantie des vices cachés
+2. Grammatical Category	Noun phrase, masculine plural (n.m.pl.)
+3. Source of the Term (Civil Code)	Book III, Title VI, Articles 1641–1643.
+4. Definition	Hidden defects, problems with something you bought that you could not have noticed at the time, and that make the thing much less useful than expected. Garantie des vices cachés is the seller's automatic legal duty to fix this, whether or not the seller knew about the defects.
+5. Context of Use-French	Civil Code (Article 1643): Il est tenu des vices cachés, quand même il ne les aurait pas connus, à moins que, dans ce cas, il n'ait stipulé qu'il ne sera obligé à aucune garantie.
+6. Translation of Context of Use - English	Civil Code: The vendor is liable for hidden defects, even if it did not know about them, unless it said in advance that it would not be bound by any such warranty.
+7. English Equivalent	Vices cachés - Latent defects/Hidden defects; Garantie des vices cachés - Warranty against latent defects/Warranty for hidden defects
+8. Alternative Terms	
+9. Domain	Private Law - Contract
+
+Terminological record 12: Bail / Bail à usage professionnel
+1. Term	Bail / Bail à usage professionnel
+2. Grammatical Category	Noun, masculine (n.m.)
+3. Source of the Term (Civil Code)	Book III, Title VIII, Articles 1709 and 1737; bail à usage professionnel is defined by Articles 113 and 118 of the OHADA Uniform Act on General Commercial Law.
+4. Definition	Bail: A lease: a contract letting someone use property, usually a building, for a set time in exchange for rent. 
+Bail à usage professionnel: a lease of premises used for a trade or profession.
+5. Context of Use - French	Civil Code (Article 1737): Le bail cesse de plein droit à l'expiration du terme fixé, lorsqu'il a été fait par écrit, sans qu'il soit nécessaire de donner congé.
+Court judgment: Un contrat de bail commercial (aujourd'hui bail à usage professionnel) prévoyant une clause de référé fonde la compétence du juge des référés pour connaître d'une action en expulsion du locataire.
+Court judgment (Supreme Court, decision No. 04/CIV of 6 January 2022): reconnaître un retard dans l'exécution de l'obligation qui incombait au locataire et qui consistait à une remise ponctuelle desdites clés.
+6. Translation of Context of Use-English	Civil Code: A lease ends automatically when its fixed term expires, where it was made in writing, without any need to give notice to quit.
+Judgment 1: A commercial lease agreement with a summary-proceedings clause gives the interim-relief judge the power to hear a claim for the tenant's eviction.
+Judgment 2: [the court should have] recognised a delay in carrying out the contractual obligation that fell on the tenant, namely handing over the keys on time.
+7. English Equivalent 	Bail - Lease,  Bail à usage professionnel → Commercial lease, locataire/preneur – Tenant, Lessee 
+8. Alternative Terms	
+9. Domain	Private Law - Contract
+
+
+Terminological record 13: Mandat / Mandataire / Mandant
+1. Term	Mandat / Mandataire / Mandant
+2. Grammatical Category	Noun, masculine (n.m.)
+3. Source of the Term (Civil Code)	Book III, Title XIII, Article 1984
+4. Definition	When one person (mandant) gives another person (mandataire) permission to act for them and in their name for example, signing papers or appearing in court on their behalf. 
+5. Context of Use-French	Civil Code (Article 1984): Le mandat ou procuration est un acte par lequel une personne donne à une autre le pouvoir de faire quelque chose pour le mandant et en son nom.
+Court judgment: dame BH née MBON Célestine, ménagère demeurant à Edéa représentée par sieur BN Bf mandataire agréé.
+6. Translation of Context of Use-English	Civil Code: A power of attorney is a transaction by which one person gives another the power to do something for them and in their name.
+Judgment: Mrs BH MBON Célestine, a housewife living in Edea, represented by Mr BN Bf, her duly authorised representative.
+7. English Equivalent	Mandat/Procuration – Proxy/Power of attorney,  
+Mandataire - Agent or Authorised representative , Mandant - the person giving instructions
+8. Alternative Terms	
+9. Domain	Private Law - Contract
+
+
+Terminological record 14: Nantissement
+1. Term	Nantissement
+2. Grammatical Category	Noun, masculine (n.m.)
+3. Source of the Term (Civil Code)	Originally Book III, Title XVII, Articles 2071–2072; replaced by Article 63 and following of the OHADA Uniform Act on Securities, which specifically names motor vehicles as one of the things that can be pledged this way.
+4. Definition	It is a security interest, something valuable set aside to guarantee a debt, but, unlike an everyday pawn-shop pledge, the debtor keeps using the item for example, keep driving a car while it is pledged.
+5. Context of Use-French	Court judgment (Cour d'appel du Littoral, decision No. 141/cc of 6 June 2011): Le contrat de vente d'automobile assorti de l'inscription d'un nantissement sur le véhicule vendu peut contenir une clause prévoyant la remise du bien au créancier en cas de défaillance du débiteur.
+6. Translation of Context of Use — English	Judgment: A contract for the sale of a car, together with a pledge over the car sold, may include a clause allowing the asset to be handed to the creditor if the debtor fails to pay.
+7. English Equivalent 	Pledge
+8. Alternative Terms	
+9. Domain	Private Law - Contract
+
+Terminological record 15: Lésion
+1. Term	Lésion
+2. Grammatical Category	Noun, feminine (n.f.)
+3. Source of the Term (Civil Code)	Book III, Title VI, Article 1674 (sale of immovables); Article 1118
+4. Definition	Being seriously short-changed on the price of a sale. For the sale of an immovable (land or a building), the seller is aggrieved if the price was less than five-twelfths of the property's real value, and may then ask the court to cancel the sale on this ground alone.
+5. Context of Use-French	Civil Code (Article 1674):  Si le vendeur a été lésé de plus de sept douzièmes dans le prix d'un immeuble, il a le droit de demander la rescision de la vente, quand même il aurait expressément renoncé dans le contrat à la faculté de demander cette rescision.
+Civil Code: Vente (rescision pour lésion) – Tribunaux de droit local. Application exclusive de la coutume des parties. Arrêt n°112 du 2 Mars 1967, Bulletin des arrêts de la CS du Cameroun Oriental.
+Court judgment: la discrimination abusive, en matière contractuelle, vise essentiellement les clauses qui ont pour objet ou pour effet de créer, au détriment du non professionnel ou consommateur, un déséquilibre significatif...
+6. Translation of Context of Use-English	Civil Code: If the seller has been aggrieved by more than seven-twelfths in the price of an immovable, the seller has the right to ask for the sale to be cancelled, even if it had expressly given up that right in the contract.
+Civil Code case note: Sale – customary courts. Applied exclusively under the parties' own custom. Judgment No. 112 of 2 March 1967.
+Court judgment: unfair discrimination, in contract matters, mainly targets clauses whose object or effect is to create a significant imbalance to the detriment of the unprofessional or consumer...
+7. English Equivalent 	Rescission on grounds of lesion (English law has no general rule letting a seller undo a sale simply because the price turned out to be unfair; the closer English ideas (undue influence, unconscionable bargain) require proof of improper pressure, not merely an unfair price. The real judgment above shows a related but distinct modern doctrine - déséquilibre significatif (significant imbalance), used for unfair terms between a business and a consumer  confirming that Cameroonian courts do engage with contractual unfairness.
+8. Alternative Terms	Remedy for gross inadequacy of price
+9. Domain	Private Law - Contract
+
+Terminological record 16: Sous-locataire / Sous-location
+1. Term	Sous-locataire / Sous-location
+2. Grammatical Category	Noun, masculine/feminine (n.m./n.f.) / Noun, feminine (n.f.)
+3. Source of the Term (Civil Code)	Book III, Title VIII, Article 1717
+4. Definition	A sub-tenant, someone the original tenant rents all or part of the property to, instead of the landlord doing so. It is the act of subletting. Article 1717 says a tenant may sublet, or even transfer the whole lease to someone else, unless the lease itself forbids it.
+5. Context of Use-French	Civil Code (Article 1717): Le preneur a le droit de sous-louer, et même de céder son bail à un autre, si cette faculté ne lui a pas été interdite.
+Court judgment: le preneur pourra sous-louer les locaux ou céder son droit au bail à toute personne morale filiale ou affiliée.
+Court judgment: Qu'il en est de même pour le cas d'une sous-location sans autorisation du bailleur, confirmée par la jurisprudence de la Cour Commune de Justice et d'Arbitrage comme une voie de fait.
+6. Translation of Context of Use-English	Civil Code: The lessee has the right to sublet, and even to transfer its lease to another person, if such right has not been taken away from it.
+Judgment 1: the tenant may sublet the premises or transfer his right under the lease to any affiliate.
+Judgment 2: The same applies to subletting without the lessor’s authorisation, which the case law of the Common Court of Justice and Arbitration has confirmed amounts to an unlawful act.
+7. English Equivalent 	Sous-location - Subletting. / Sous-locataire - Sub-tenant
+8. Alternative Terms	Sous-bail (sub-lease), the contract itself, closely related.
+9. Domain	Private Law - Contract
+
+Terminological record 17: Transiger / Transaction
+1. Term	Transiger / Transaction
+2. Grammatical Category	Verb / Noun, feminine (n.f.)
+3. Source of the Term (Civil Code)	Book III, Title XV, Articles 2044-2045
+4. Definition	To settle a dispute by mutual agreement instead of going to court, or to end a court case early by agreement.
+5. Context of Use-French	Civil Code (Article 2044): La transaction est un contrat par lequel les parties terminent une contestation née, ou préviennent une contestation à naître. Ce contrat doit être rédigé par écrit."
+Court judgment : l'article 2044 du texte susdit énonce que « la transaction est un contrat par lequel les parties terminent une contestation née... ce contrat doit être rédigé ».
+Court judgment: Constatons qu'une transaction à l'amiable est intervenue entre les parties suivant protocole d'accord du 11/04/2011 versé au dossier.
+6. Translation of Context of Use-English	Civil Code: Out of court settlement is a contract by which the parties end a dispute that has already begun, or head off a dispute that might arise. Such a contract must be made in writing.
+Judgment 1: Article 2044 of the above-mentioned text states that “an out of court settlement is a contract by which the parties end a dispute that has already begun... such a contract must be made in writing.”
+Judgment 2: We find that an amicable settlement was reached between the parties, under a settlement agreement dated 11 April 2011, placed on the case file.
+7. English Equivalent 	Transiger - to settle / to compromise, transaction - settlement (agreement) / compromise agreement.
+8. Alternative Terms	Protocole d'accord - Settlement agreement/memorandum of agreement Règlement amiable - Amicable/out-of-court settlement.
+9. Domain	Private Law - Contract
+
+
+Terminological record 18: Contrat synallagmatique
+1. Term	Contrat synallagmatique
+2. Grammatical Category	Noun phrase, masculine (n.m.)
+3. Source of the Term (Civil Code)	Book III, Title III, Article 1102.
+4. Definition	A contract in which both parties bind themselves to each other at the same time, so that each side's contractual obligation is the counterpart of the other's. A lease is an example, the lessor provides the premises and the lessee pays the rent.
+5. Context of Use-French	Civil Code (Article 1102): Le contrat est synallagmatique ou bilatéral lorsque les contractants s'obligent réciproquement les uns envers les autres.
+Court judgment (Court of First Instance of Yaoundé-Ekounou, 10 February 2011, No. 03): le bail commercial étant un contrat synallagmatique qui crée des droits et obligations entre les parties, il incombe au bailleur comme au locataire de respecter leurs obligations respectives afin d'en assurer la bonne et parfaite exécution.
+Court judgment (High Court of Wouri, 15 January 2013, No. 0002): les parties ont conclu une convention synallagmatique de bail à loyers à usage commercial
+6. Translation of Context of Use-English	Civil Code: A contract is synallagmatic or bilateral where the contracting parties bind themselves mutually towards each other.
+Judgment 1: since a commercial lease is a bilateral contract that creates rights and obligations between the parties, the lessor and the lessee must both respect their respective contractual obligations to make sure it is properly and fully performed.
+Judgment 2: the parties concluded a bilateral lease agreement for commercial premises.
+7. English Equivalent 	Bilateral contract
+8. Alternative Terms	Contrat bilatéral / Convention synallagmatique - Bilateral contract or agreement. The opposite is contrat unilatéral - Unilateral contract (Article 1103).
+9. Domain	Private Law - Contract
+ 
+ 
+Terminological record 19: Clause résolutoire / Condition résolutoire
+1. Term	Clause résolutoire / Condition résolutoire
+2. Grammatical Category	Noun phrase, feminine (n.f.)
+3. Source of the Term (Civil Code)	Book III, Title III, Articles 1183-1184. In the lease judgments, clause résolutoire is applied under Articles 101 and 133 of the OHADA Uniform Act on General Commercial Law.
+4. Definition	A term written into a contract, most often a lease, saying that the contract ends automatically if one party fails to carry out a stated contractual obligation, such as paying the rent.
+5. Context of Use-French	Civil Code (Article 1184): La condition résolutoire est toujours sous-entendue dans les contrats synallagmatiques, pour le cas où l'une des deux parties ne satisfera point à son engagement.
+Court judgment (Court of First Instance of Yaoundé-Ekounou, 25 April 2013, No. 15): ordonner l'exécution provisoire nonobstant appel en cas d'expulsion fondée sur un titre foncier conférant des droits non contestés ou sur un bail écrit, assorti d'une clause résolutoire
+6. Translation of Context of Use-English	Civil Code: A resolutory condition is always implied in synallagmatic or bilateral contracts, in the event that either of the two parties fails to perform their contractual obligation.
+Judgment: order provisional enforcement notwithstanding appeal in the case of an eviction based on a land title conferring undisputed rights or on a written lease containing a termination clause.
+7. English Equivalent 	Termination clause (forfeiture clause)
+8. Alternative Terms	Condition résolutoire - Resolutory condition. 
+Clause résolutoire de plein droit - Automatic termination clause.
+9. Domain	Private Law - Contract
+ 
+ 
+Terminological record 20: Compensation
+1. Term	Compensation
+2. Grammatical Category	Noun, feminine (n.f.)
+3. Source of the Term (Civil Code)	Book III, Title III, Articles 1289-1291.
+4. Definition	When two parties owe each other money, the two debts cancel each other out, up to the amount of the smaller one. In this sense compensation has nothing to do with paying damages for harm.
+5. Context of Use-French	Civil Code (Article 1289): Lorsque deux personnes se trouvent débitrices l'une envers l'autre, il s'opère entre elles une compensation qui éteint les deux dettes, de la manière et dans les cas ci-après exprimés.
+Court judgment (Court of First Instance of Yaoundé-Ekounou, 8 September 2011, No. 47): le défaut de réciprocité d'obligation exclut toute possibilité de compensation
+Court judgment (same judgment): le preneur voudrait opérer compensation entre une créance de loyers certaine, liquide et exigible et une éventuelle condamnation dont il aurait gain de cause
+Court judgment (same judgment): une compensation de 80 000 FCFA d'arriérés de loyers sur l'ensemble de ces condamnations doit être opérée
+6. Translation of Context of Use-English	Civil Code: Where two parties are indebted to each other, a set off is brought about between them and both debts are extinguished, in the manner and in the cases hereafter laid down.
+Judgment 1: a lack of reciprocal contractual obligation rules out any possibility of a set-off.
+Judgment 2: the tenant wishes to set off a rent debt that is certain, fixed in amount and due against a possible award that he might win.
+Judgment 3: a set-off of 80,000 FCFA of rent arrears against all these awards must be made.
+7. English Equivalent 	Set off
+8. Alternative Terms	
+9. Domain	Private Law - Contract
+ 
+
+Terminological record 21: Expertise
+1. Term	Expertise
+2. Grammatical Category	Noun, feminine (n.f.)
+3. Source of the Term (Civil Code)	Book III, Title VIII, Article 1716 (expert valuation of a lease price); Articles 1678-1680 (expert report).
+4. Definition	A technical report by an expert, ordered by the court or requested by a party, to value or assess something such as a rent, goods or damage. It is not the English word expertise, which means a person's skill.
+5. Context of Use-French	Civil Code (Article 1716): Lorsqu'il y aura contestation sur le prix du bail verbal dont l'exécution a commencé, et qu'il n'existera point de quittance, le propriétaire en sera cru sur son serment, si mieux n'aime le locataire demander l'estimation par experts ; auquel cas les frais de l'expertise restent à sa charge, si l'estimation excède le prix qu'il a déclaré.
+Court judgment (Court of Appeal of the Centre, 14 April 2010, No. 310): C Ab qui conteste le prix du loyer à 100.000 francs doit solliciter une expertise à ses frais
+Court judgment (Supreme Court, 6 May 2021, No. 28): les Juges d'Appel n'ont pas cru devoir ordonner une expertise aux fins de déterminer la valeur marchande des machines
+6. Translation of Context of Use-English	Civil Code: Where there is a controversy as to the price of a verbal lease which is being carried out, and there is no receipt, the owner shall be believed upon his oath, unless the tenant prefers to apply for an appraisal by experts; in which case, the costs of the appraisement shall be charged to him, if the appraisal exceeds the price which he has declared.
+Judgment 1: C Ab, who disputes the rent of 100,000 francs, must request an expert appraisal at his own expense.
+Judgment 2: the Appeal Judges did not think it necessary to order an expert appraisal to determine the market value of the machines.
+7. English Equivalent 	Expert appraisal / Expert report
+8. Alternative Terms	
+9. Domain	Private Law - Contract
+
+ 
+4.1.2 Terminological Records: Civil Liability
+Terminological Record 1: Responsabilité Civile (délictuelle)
+1. Term	Responsabilité Civile (délictuelle)
+2. Grammatical Category	Noun phrase, feminine (n.f.)
+3. Source of the Term (Civil Code)	Book III, Title IV, Article 1382 and following.
+4. Definition	The general duty to make good the harm you cause to someone outside of a contract.
+5. Context of Use - French	Civil Code (Article 1382): Tout fait quelconque de l'homme, qui cause à autrui un dommage, oblige celui par la faute duquel il est arrivé, à le réparer.
+Court judgment (RESPONSABILITE_CONTRACTUELLE sub-corpus): le juge a donc fait recours au droit commun de la responsabilité civile pour résoudre ce différend.
+6. Translation of Context of Use - English	Civil Code: Any act whatsoever through which a person causes harm to another obliges the person by whose fault it happened to repair it.
+Court judgment: the judge therefore fell back on the law of civil liability to settle the dispute.
+7. English Equivalent	Civil liability / Delictual (tortious) liability. 
+8. Alternative Terms	Délit civil, Quasi-délit (wrong due to carelessness) - Civil wrong / Tort 
+9. Domain	Private Law - Civil Liability
+
+ 
+Terminological Record 2: Faute (Faute lourde, Faute intentionnelle)
+1. Term	Faute (Faute lourde, Faute intentionnelle)
+2. Grammatical Category	Noun, feminine (n.f.)
+3. Source of the Term (Civil Code)	Book III, Title IV, Articles 1382–1383.
+4. Definition	Faute - wrongdoing that makes someone legally responsible for the harm it causes. This can be on purpose or mere carelessness, or anything in between; French law does not draw as hard a line between these as English law often does. Faute lourde is a serious, obvious kind of carelessness, much worse than an ordinary mistake but still not done on purpose. Faute intentionnelle means doing it on purpose.
+5. Context of Use-French	Civil Code (Article 1382): Tout fait quelconque de l'homme, qui cause à autrui un dommage, oblige celui par la faute duquel il est arrivé, à le réparer.
+Court judgment (lease dispute, on a lessor’s fault): la faute du loueur a causé à la preneuse une perte à travers les travaux de restauration du nouveau fonds loué ... et un manque à gagner découlant de la perte d'une partie de sa clientèle.
+Court judgment (employment dispute, on serious misconduct): la rupture de contrat peut intervenir sans préavis en cas de faute lourde, sous réserve de l'appréciation de la juridiction compétente en ce qui concerne la gravité de la faute.
+6. Translation of Context of Use-English	Civil Code: Any act whatsoever through which causes harm to another obliges the person by whose fault it happened to repair it.
+Judgment 1: the lessor’s negligence caused the lessee a loss through the repair works on the newly leased premises ... and a loss of earnings from losing part of the customer base.
+Judgment 2: the contract may be terminated without notice in the case of a dereliction of duty, subject to the competent court's own view of how serious the misconduct was.
+7. English Equivalent	Faute – Negligence/Fault; Faute lourde - Dereliction of duty; Faute intentionnelle - Wilful wrongdoing or misconduct. 
+8. Alternative Terms	
+9. Domain	Private Law - Civil Liability
+
+Terminological record 3: Dommage / Préjudice
+1. Term	Dommage / Préjudice
+2. Grammatical Category	Noun, masculine (n.m.) / Noun, masculine (n.m.)
+3. Source of the Term (Civil Code)	Book III, Title IV, Article 1382 (dommage); préjudice is not separately defined but is used throughout the court rulings alongside dommage.
+4. Definition	Both mean the harm, loss, or injury a person actually suffers, which the law tries to put right through compensation. 
+5. Context of Use-French	Civil Code (Art. 1382): Tout fait quelconque de l'homme, qui cause à autrui un dommage, oblige celui par la faute duquel il est arrivé, à le réparer.
+Court judgment (Tribunal de Grande Instance du Wouri, civil judgment No. 0002/CIV of 15 January 2013): la juridiction saisie par le locataire évincé, pour réparation du préjudice subi est fondée, en application du droit interne, à condamner le bailleur aux dommages et intérêts au titre de damnum emergens et de lucrum cessans.
+6. Translation of Context of Use-English	Civil Code: Any act whatsoever through which causes harm to another obliges the person by whose fault it happened to repair it.
+Court judgment: the court dealing with the evicted tenant's claim is entitled, under domestic law, in order to repair the harm suffered, to order the lessor to pay damages covering both the loss actually suffered and the loss of profit.
+7. English Equivalent	Dommage - damage/harm; Préjudice - harm/loss/injury
+8. Alternative Terms	
+9. Domain	Private Law - Civil Liability
+
+Terminological record 4: Dommage corporel
+1. Term	Dommage corporel
+2. Grammatical Category	Noun phrase, masculine (n.m.)
+3. Source of the Term (Civil Code)	Book III, Title IV, Article 1382; named in Article 32(1) of Law No. 98/015 of 14 July 1998 on classified establishments, quoted directly in one of the judgments used for the present study.
+4. Definition	It is physical injury to a person's body, as opposed to damage to property or purely emotional harm.
+5. Context of Use-French	Court judgment (Supreme Court, decision No. 128/P/CI/CS of 17 October 2019, quoting Article 32(1) of Law No. 98/015): est responsable civilement, sans qu'il soit besoin de prouver une faute, tout exploitant dont l'établissement cause un dommage corporel ou matériel résultant de son mauvais fonctionnement.
+6. Translation of Context of Use-English	Any operator whose establishment causes bodily injury or property damage resulting from its malfunction shall be duly liable, without the need to prove fault.
+7. English Equivalent 	Bodily injury / Property damage
+8. Alternative Terms	Dommage moral (harm which causes emotional pain, distress or damage to someone's good name or dignity, grief.) - Non-pecuniary damage
+9. Domain	Private Law - Civil Liability
+
+ 
+Terminological record 5: Responsabilité du fait d'autrui
+1. Term	Responsabilité du fait d'autrui
+2. Grammatical Category	Noun phrase, feminine (n.f.)
+3. Source of the Term (Civil Code)	Book III, Title IV, Article 1384.
+4. Definition	Being legally responsible for someone else's wrongdoing, not your own for example an employer held responsible for harm caused by an employee while doing their job.
+5. Context of Use- French	Civil Code (Article 1384): on est responsable non seulement du dommage que l'on cause par son propre fait, mais encore, de celui qui est causé par le fait des personnes dont on doit répondre ... les maîtres et les commettants sont responsables du dommage causé par leurs domestiques et préposés dans les fonctions auxquelles ils ont été employés...
+Court judgment (case-note on an employer's liability): le juge a estimé que le véritable débiteur était le demandeur, Bh Az, qui ... avait été condamné en qualité de civilement responsable, du fait de son employé.
+Court judgment (Supreme Court, decision No. 128/P/CI/CS of 17 October 2019, quoting Article 32(1) of Law No. 98/015): est responsable civilement, sans qu'il soit besoin de prouver une faute, tout exploitant dont l'établissement cause un dommage corporel ou matériel résultant de son mauvais fonctionnement.
+
+6. Translation of Context of Use-English	Civil Code: one is liable not only for the harm caused by one's own act, but also for those caused by the acts of persons one must answer for ... employers are liable for harm caused by their employees in the jobs for which they were employed.
+Judgment: the judge decided that the true debtor was the plaintiff, Bh Az, who ... had been held liable, as employer, for the acts of their employee.
+Judgment: Any operator whose establishment causes bodily injury or property damage resulting from its malfunction shall be duly liable, without the need to prove fault.
+7. English Equivalent 	Vicarious liability
+8. Alternative Terms	Responsabilité du fait des choses, Responsabilité de plein droit (A person can be held legally responsible for harm caused by something under their control, their property, their equipment, or a dangerous activity, even if that person did nothing wrong themselves.) - Strict liability
+9. Domain	Private Law - Civil Liability
+
+Terminological record 6: Indemnité / Indemnisation
+1. Term	Indemnité / Indemnisation
+2. Grammatical Category	Noun, feminine (n.f.)
+3. Source of the Term (Civil Code)	Book III, Title IV, Article 1382 (the general duty to repair harm); indemnisation is also a key word in the OHADA/CIMA regional motor-insurance rules mentioned in one of the judgments used for this study.
+4. Definition	Money paid to make up for harm or loss.
+5. Context of Use-French	Court judgment (removal from land): Déguerpi sans paiement d'une indemnité d'éviction.
+Court judgment (on a motor-insurance compensation scheme): Le régime de l'indemnisation du Code CIMA ... est fondé sur la responsabilité civile.
+6. Translation of Context of Use-English	Judgment 1: Removed from the property without payment of eviction compensation.
+Judgment 2: The compensation scheme under the CIMA [regional insurance] Code ... is based on civil liability.
+7. English Equivalent (derived from Context of Use)	Compensation / Indemnify. 
+8. Alternative Terms	Indemnité d'éviction – Severance pay
+9. Domain	Private Law - Civil Liability
+
+Terminological record 7: Réparation
+1. Term	Réparation
+2. Grammatical Category	Noun, feminine (n.f.)
+3. Source of the Term (Civil Code)	Book III, Title IV, Article 1382.
+4. Definition	Making good the harm caused.
+5. Context of Use - French	Civil Code (Art. 1382): Tout fait quelconque de l'homme, qui cause à autrui un dommage, oblige celui par la faute duquel il est arrivé, à le réparer.
+Court judgment (RESPONSABILITE_CONTRACTUELLE sub-corpus): la responsabilité civile paraît encore suffisante pour assurer la fonction de réparation des dommages.
+Court judgment: la responsabilité civile ici est celle au sens du Code civil qui, avant l'avènement du Code CIMA, reposait sur la faute et la réparation intégrale.
+6. Translation of Context of Use-English	Civil Code: Any act whatsoever through which causes harm to another obliges the person by whose fault it happened to repair it.
+Judgment 1: Civil liability still seems enough to carry out the task of repairing the damage.
+Judgment 2: Civil liability here is the kind found in the Civil Code, which, before the CIMA [insurance] Code came in, was based on fault and full compensation.
+7. English Equivalent 	Compensation / Reparations
+8. Alternative Terms	Réparation intégrale - Full compensation 
+9. Domain	Private Law - Civil Liability
+
+
+Terminological record 8: Cause étrangère
+1. Term	Cause étrangère
+2. Grammatical Category	Noun phrase, feminine (n.f.)
+3. Source of the Term (Civil Code)	Book III, Title III, Article 1147
+4. Definition	An external factor, something that happened because of a reason completely outside the defendant's control, such as an accident nobody could have prevented. Showing this can free the defendant from having to pay.
+5. Context of Use - French	Civil Code (Article 1147): toutes les fois qu'il ne justifie pas que l'inexécution provient d'une cause étrangère qui ne peut lui être imputée.
+Court judgment (comparing the ordinary Civil Code liability regime with the newer CIMA motor-insurance regime): elle est distincte de la responsabilité dite automatique mise en place par le Code CIMA, laquelle se caractérise par la suppression de la cause étrangère, la faute de la victime et surtout, l'instauration des barèmes et des plafonds.
+6. Translation of Context of Use - English	Civil Code: whenever a party to a contract fails to prove that non-performance resulted from an external cause not attributable to it.
+Court judgment: It is distinct from the so-called strict liability established by the CIMA Code, which is characterised by the elimination of the defence of an external cause, the fault of the victim, and above all, the need to use statutory compensation scales and caps.
+7. English Equivalent 	External cause
+8. Alternative Terms	
+9. Domain	Private Law - Civil Liability
+
+
+Terminological Record 9: Injonction de délivrer / Injonction de payer
+1. Term	Injonction de délivrer / Injonction de payer
+2. Grammatical Category	Noun phrase, feminine (n.f.)
+3. Source of the Term (Court Ruling)	Littoral Court of Appeal.
+4. Definition	A fast court procedure that lets a creditor force a debtor to hand over a specific item (injonction de délivrer) or to pay a clear, undisputed debt (injonction de payer), without a full trial first.
+5. Context of Use-French	Court judgment (Cour d'appel du Littoral, decision No. 141/cc of 6 June 2011, headnote): Ce dernier peut le contraindre à s'exécuter par la procédure d'injonction de délivrer prévue par l'article 19 AUPSRVE.
+6. Translation of Context of Use-English	The creditor may force the debtor to comply through the order-to-deliver procedure set out in Article 19 of the (OHADA enforcement law).
+7. English Equivalent	Order to deliver procedure / Order to pay
+8. Alternative Terms	
+9. Domain	Private Law – Civil Liability
+
+ 
+Terminological record 10: Dommages-intérêts
+1. Term	Dommages-intérêts
+2. Grammatical Category	Noun, masculine plural (n.m.pl.)
+3. Source of the Term (Civil Code)	Book III, Title III, Articles 1146-1153 (damages for non-performance). The same remedy applies to harm caused outside a contract under Article 1382.
+4. Definition	The money a court orders a person to pay to make up for a loss, whether the loss comes from a breach of contract or from wrongdoing. Article 1149 says that damages cover the loss suffered and the profit the creditor was deprived of.
+5. Context of Use-French	Civil Code (Article 1149): Les dommages et intérêts dus au créancier sont, en général, de la perte qu'il a faite et du gain dont il a été privé, sauf les exceptions et modifications ci-après.
+Court judgment (High Court of Sanaga Maritime, 12 March 2009, No. 02): à un franc symbolique à titre de dommages-intérêts
+Court judgment (Court of Appeal of the West, 24 August 2011, No. 70): le paiement de la somme de 4 812 500 francs à titre de dommages-intérêts
+6. Translation of Context of Use-English	Civil Code: Damages due to a creditor are, as a rule, for the loss which it has suffered and the profit which it has been deprived of, subject to the exceptions and modifications below.
+Judgment 1: to one symbolic franc as damages.
+Judgment 2: the payment of the sum of 4,812,500 francs as damages.
+7. English Equivalent 	Damages
+8. Alternative Terms	Dommages et intérêts – Damages. 
+Dommage - Damage or harm
+9. Domain	Private Law - Civil Liability
+  
+Terminological record 11: Garde / Gardien
+1. Term	Garde / Gardien
+2. Grammatical Category	Noun, feminine (n.f.) / Noun, masculine (n.m.)
+3. Source of the Term (Civil Code)	Book III, Title IV, Article 1384, paragraph 1.
+4. Definition	Having a thing, goods or property under one's control and care. Under Article 1384, a person is responsible for harm caused by things in their custody. In the judgments, a carrier has goods "sous sa garde", and a court officer is appointed "gardien" of seized goods.
+5. Context of Use-French	Civil Code (Article 1384): On est responsable non seulement du dommage que l'on cause par son propre fait, mais encore de celui qui est causé par le fait des personnes dont on doit répondre, ou des choses que l'on a sous sa garde.
+Court judgment (Littoral Court of Appeal, 18 February 2011, No. 032): la responsabilité du transporteur couvre la période pendant laquelle les marchandises sont sous sa garde, au port de chargement, durant le transport maritime et au port de déchargement
+Court judgment (Court of First Instance of Edéa, 24 February 2011, No. 01): a été constitué gardien des biens saisis
+6. Translation of Context of Use-English	Civil Code: A person is liable not only for the damages caused by their own act, but also for that which is caused by the acts of persons for whom they are responsible, or by things which are in their custody.
+Judgment 1: the carrier's liability covers the period during which the goods are in its custody, at the port of loading, during carriage by sea and at the port of discharge.
+Judgment 2: was appointed custodian of the seized goods.
+7. English Equivalent 	Custody (garde) / Custodian (gardien)
+8. Alternative Terms	Constitué gardien - Appointed custodian.
+9. Domain	Private Law - Civil Liability
+Terminological record 12: Civilement responsable
+1. Term	Civilement responsable
+2. Grammatical Category	Adjective phrase used as a noun, masculine (n.m.)
+3. Source of the Term (Civil Code)	Civil Code Article 1384 (the rule that makes a person answerable for another's act).
+4. Definition	The person or company that a court orders to pay compensation for harm caused by someone else, for example an employer for an employee. It is not always the person who actually caused the harm.
+5. Context of Use-French	Civil Code (Article 51): Tout dépositaire des registres sera civilement responsable des altérations qui y surviendront, sauf son recours, s'il y a lieu, contre les auteurs desdites altérations.
+Court judgment (Littoral Court of Appeal, 17 June 2011, No. 088): cités à comparaître devant le Tribunal correctionnel d'Edéa en qualité de prévenu et civilement responsable, [...] furent condamnés à indemniser la victime à hauteur de 7.977.000 francs
+Court judgment (Court of First Instance of Dschang, 7 January 2010, No. 03): le requérant Bh Az a été condamné en qualité de civilement responsable à lui payer la somme de 423.252 francs à titre de dommages-intérêts
+6. Translation of Context of Use-English	Civil Code: A custodian of registers shall be civilly liable for the alterations that occur in them, subject to his remedy, if there is occasion, against the authors of those alterations.
+Judgment 1: summoned before the Criminal Court of Edéa as defendant and party civilly liable, [...] were ordered to compensate the victim in the amount of 7,977,000 francs.
+Judgment 2: the applicant Bh Az was ordered, as the party civilly liable, to pay him the sum of 423,252 francs as damage.
+7. English Equivalent 	Civilly liable
+8. Alternative Terms	
+9. Domain	Private Law - Civil Liability
+
+Terminological record 13: Responsabilité contractuelle
+1. Term	Responsabilité contractuelle
+2. Grammatical Category	Noun phrase, feminine (n.f.)
+3. Source of the Term (Civil Code)	Book III, Title III, Articles 1146-1155, especially Article 1147 
+4. Definition	A person's duty to compensate the other party for harm caused by non-performance of a contract. It is separate from responsabilité délictuelle, which covers harm caused outside any contract.
+5. Context of Use-French	Civil Code (Article 1147): Le débiteur est condamné, s'il y a lieu, au paiement de dommages et intérêts, soit à raison de l'inexécution de l'obligation, soit à raison du retard dans l'exécution, toutes les fois qu'il ne justifie pas que l'inexécution provient d'une cause étrangère qui ne peut lui être imputée, encore qu'il n'y ait aucune mauvaise foi de sa part.
+Court judgment (Supreme Court, 7 February 2019, No. 008/CIV): c'est en violation de cette disposition légale que sa responsabilité contractuelle a été retenue
+Court judgment (High Court of Nyong-et-Kéllé, 21 November 2011, No. 32): engager la responsabilité dudit banquier dans le cadre d'une responsabilité contractuelle
+6. Translation of Context of Use-English	Civil Code: A debtor shall be ordered to pay damages, if there is occasion, either by reason of the non-performance of the contractual obligation, or by reason of delay in performing, whenever they do not prove that the non-performance comes from an external cause which may not be ascribed to them, although there is no bad faith on their part.
+Judgment 1: it is in breach of such legal provision that its contractual liability was upheld.
+Judgment 2: hold the said banker liable under contractual liability.
+7. English Equivalent 	Contractual liability
+8. Alternative Terms	Responsabilité délictuelle - Delictual (tortious) liability
+9. Domain	Private Law - Civil Liability
+
+4.2. Conclusion
+This chapter has worked through thirty-four terms from Book III of the Civil Code and 15 Cameroon court judgments. Terms were grouped into two parts, Contracts and Civil Liability. French sentence first, then its English translation, and then the proposed English equivalent. In this way, the choice is backed by evidence. 

@@ -1,24 +1,30 @@
-"""
-URL configuration for config project.
+﻿"""
+TRAPRO Project URL Configuration
+================================
 
-The `urlpatterns` list routes URLs to views. For more information please see:
-    https://docs.djangoproject.com/en/5.2/topics/http/urls/
-Examples:
-Function views
-    1. Add an import:  from my_app import views
-    2. Add a URL to urlpatterns:  path('', views.home, name='home')
-Class-based views
-    1. Add an import:  from other_app.views import Home
-    2. Add a URL to urlpatterns:  path('', Home.as_view(), name='home')
-Including another URLconf
-    1. Import the include() function: from django.urls import include, path
-    2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
+Central URL routing for the TRAPRO backend API.
 """
+
 from django.contrib import admin
 from django.urls import include, path
 
+from config.auth_views import (
+    csrf_token_view,
+    current_user_view,
+    login_view,
+    logout_view,
+)
+
+
 urlpatterns = [
-    path('admin/', admin.site.urls),
+    # Django administration.
+    path("admin/", admin.site.urls),
+
+    # Authentication and session management.
+    path("api/v1/auth/csrf/", csrf_token_view, name="api-csrf"),
+    path("api/v1/auth/login/", login_view, name="api-login"),
+    path("api/v1/auth/logout/", logout_view, name="api-logout"),
+    path("api/v1/auth/me/", current_user_view, name="api-current-user"),
 
     # Legal source management API.
     path(
@@ -30,5 +36,11 @@ urlpatterns = [
     path(
         "api/v1/extraction/",
         include("apps.extraction.urls"),
+    ),
+
+    # Bilingual legal terminology API.
+    path(
+        "api/v1/terminology/",
+        include("apps.terminology.urls"),
     ),
 ]

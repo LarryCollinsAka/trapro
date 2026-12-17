@@ -101,6 +101,7 @@ class SourceDocument(models.Model):
     # File storage is handled by Django's configured storage backend.
     original_file = models.FileField(
         upload_to=source_upload_path,
+        blank=True,
     )
 
     # Preserve the filename supplied by the uploader.

@@ -1,0 +1,102 @@
+trapro/
+│
+├── .venv/
+├── .git/
+├── .env
+├── .gitignore
+├── README.md
+├── manage.py
+├── requirements.txt
+│
+├── config/
+│   ├── __init__.py
+│   ├── settings.py
+│   ├── urls.py
+│   ├── asgi.py
+│   └── wsgi.py
+│
+├── apps/
+│   ├── __init__.py
+│   │
+│   ├── legal_sources/
+│   │   ├── migrations/
+│   │   ├── services/
+│   │   ├── tests/
+│   │   ├── models.py
+│   │   ├── serializers.py
+│   │   ├── views.py
+│   │   ├── urls.py
+│   │   ├── admin.py
+│   │   └── apps.py
+│   │
+│   ├── extraction/
+│   │   ├── migrations/
+│   │   ├── services/
+│   │   ├── tests/
+│   │   ├── models.py
+│   │   ├── serializers.py
+│   │   ├── views.py
+│   │   ├── urls.py
+│   │   ├── admin.py
+│   │   └── apps.py
+│   │
+│   ├── terminology/
+│   │   ├── migrations/
+│   │   ├── services/
+│   │   ├── tests/
+│   │   ├── models.py
+│   │   ├── serializers.py
+│   │   ├── views.py
+│   │   ├── urls.py
+│   │   ├── admin.py
+│   │   └── apps.py
+│   │
+│   └── [future Django applications]/
+│
+├── frontend/
+│   ├── app/
+│   │   ├── api/
+│   │   │   └── v1/
+│   │   │       └── [...path]/
+│   │   ├── login/
+│   │   ├── search/
+│   │   ├── terminology/
+│   │   ├── legal-sources/
+│   │   ├── extraction/
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   │
+│   ├── components/
+│   │   ├── ui/
+│   │   ├── layout/
+│   │   └── app-shell.tsx
+│   │
+│   ├── hooks/
+│   ├── lib/
+│   ├── services/
+│   ├── types/
+│   ├── public/
+│   ├── package.json
+│   ├── tsconfig.json
+│   └── next.config.ts
+│
+├── media/
+│   └── legal_sources/
+│
+├── static/
+│
+├── documentation/
+│   ├── architecture/
+│   ├── database/
+│   ├── api/
+│   ├── extraction/
+│   ├── terminology/
+│   ├── diagrams/
+│   ├── deployment/
+│   └── development_log/
+│
+├── scripts/
+│   ├── Start-TRAPRO.bat
+│   └── Stop-TRAPRO.bat
+│
+└── tests/
